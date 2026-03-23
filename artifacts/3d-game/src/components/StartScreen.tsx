@@ -161,7 +161,7 @@ export default function StartScreen() {
         style={{
           position: "absolute",
           inset: 0,
-          backgroundImage: "url('/thumbnail.png')",
+          backgroundImage: "url('/thumbnail-cartoon.png')",
           backgroundSize: "cover",
           backgroundPosition: "center 20%",
           transformOrigin: "60% 30%",
